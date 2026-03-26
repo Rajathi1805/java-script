@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O B J E C T </title>
+</head>
+<button id="btn">click.Me</button>
+<p id="text">HELLO</p>
+<body>
+    <script>
+        let btn=document.getElementById("btn");
+        btn.addEventListener("click",function()
+        {
+         document.getElementById("text").innerText="HAI HOW IS YOUR DAY TODAY"
+         document.body.style.backgorundcolor="lightgreen";
+         let newpara=document.createElement("P");
+        newpara.innerText="MAKE ME SMILE THAN YOU LEAVE😉😎😎!!!!";
+        document.body.appendChild(newpara);
+        });
+    
+    </script>  
+    
+
+    
+</body>
+</html>

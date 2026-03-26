@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BUTTERFLY</title>
+
+</head>
+<body>
+<script>
+let n=4;
+for(let i=1;i<=n;i++)
+{
+let left="*".repeat(i);
+let space="".repeat(2*(n-i));
+let right="*".repeat(i);
+console.log( left+ space+ right);
+}
+for(let i=1;i>=n;i--)
+{
+let left="*".repeat(i);
+let space="".repeat(2*(n-i));
+let right="*".repeat(i);
+console.log( left+ space+ right);
+}
+
+
+</script>    
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let arr1 = [2,5,8,11];
+let arr2 = [3,4,7,10];  
+
+let merged = [];
+let k = 0;
+for (let i = 0; i < arr1.length; i++) {
+    merged[k++] = arr1[i];
+}
+
+for (let i = 0; i < arr2.length; i++) {
+    merged[k++] = arr2[i];
+}
+
+for (let i = 0; i < merged.length; i++) {
+
+    let num = merged[i];
+    let isPrime = true;
+
+    if (num <= 1) {
+        isPrime = false;
+    }
+
+    for (let j = 2; j < num; j++) {
+        if (num % j === 0) {
+            isPrime = false;
+            break;
+        }
+    }
+
+    if (isPrime) {
+
+        if (num % 2 === 0) {
+            console.log(num + " Even Prime");
+        } else {
+            console.log(num + " Odd Prime");
+        }
+
+    }
+}
+    </script>
+</body>
+</html>

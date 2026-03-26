@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MERGING OF 2 NUMBERS  AND IMPLEMENTING PALINDROME AND ARMSTRONG EVEN AND ODD 
+    </title>
+</head>
+<body>
+    <script>
+        let arr1 = [2,5,8,11];
+        let arr2 = [3,4,5,10];
+        let merged= [];
+        let k = 0;
+        for (let i=0;i<arr1.length;i++){
+            merged[k+1] = arr1[i];
+        } 
+        for(let j=0; j<arr2.length;j++)
+        {
+            merged[k+1]=arr[j];
+        }
+        console.log("merged array:");  
+        for(let i=o;i<merged.length;i++){
+            console.log(merged[i]);
+        }
+        console.log("............")
+        console.log("Armstrong numbers:");
+        for(let i=0;i<merged.length;i++){
+            let num=merged[i];
+            let temp=num;
+            let sum=0;
+            while(temp>0){
+                let digit=temp%10;
+                sum=sum+digit*digit*digit;
+                temp=(temp-digit)/10;
+            }
+            if(sum==num){
+                console.log(num);
+
+            }
+        }
+        console.log("..........");
+        console.log("palindrome numbers:");
+        for(let i=0;i<merged.length;i++){
+            let num=merged[i];
+            let temp=num;
+            let rev=0;
+            while (temp>0) {
+                let digit=temp=temp%10;
+                rev=rev*10+digit;
+                temp=(temp-digit)/10;
+            
+                
+            }
+            if(rev==num){
+                console.log(num);
+            }
+        }
+        console.log(".........");
+        primenumbers
+        console.log("even prime numbers:");
+        for(let i=0;i<merged.length;i++){
+            let num=merged[i];
+            let count=0;
+            for(let j=1;j<=num;j++){
+                if(num % j==0){
+            count++;
+                }
+                }
+                if(count==2 && num % 2==0){
+                    console.log(num);
+                }
+        }
+        console.log("..........");
+        console.log("odd prime numbers:");
+        for(let i=0;i<merged.length;i++){
+            let num=merged[i];
+            let count=0;
+            for(let j=1;j<=num;j++){
+                if(num % j==0){
+                    count++;
+
+                }
+            }
+            if(count==2 && num % 2 !=0);
+            {
+                console.log(num);
+            }
+        }
+
+        
+
+
+
+
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let arr = [];
+let n = (prompt("Enter number of elements:"));
+
+ 
+for (let i = 0; i < n; i++) {
+    arr[i] = (prompt("Enter value:"));
+}
+
+let search = (prompt("Enter value to search:"));
+
+let found = false;
+
+
+for (let i = 0; i < arr.length; i++) {
+    if (arr[i] === search) {
+        arr[i] = arr[i] + 10;   
+        console.log("Updated at index:", i);
+        found = true;
+        break;
+    }
+}
+
+if (!found) {
+    console.log("Not Found");
+}
+console.log("Updated Array:", arr);
+    </script>
+    
+</body>
+</html>

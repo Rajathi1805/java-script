@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>array length</title>
+</head>
+<body>
+    <script>
+let arr = [];
+let n = (prompt("enter the number of elemnts"));
+for (let i=0;i<n;i++)
+{
+    arr [i] = (prompt("Enter the  value:"));
+}
+let count = 0;
+for(let i in arr)
+{
+    count ++;
+}
+console.log("Array Length:",count);
+let search = (prompt("Enter the value to search:"));
+let found = false;
+for (let i=0; i<count; i++)
+{
+    if(arr [i]== search){
+        console.log("value found at index:", i);
+        founf = true;
+        break;
+
+    }
+}
+if(! found){
+    console.log("not found")
+}
+
+
+    </script>
+    
+</body>
+</html>

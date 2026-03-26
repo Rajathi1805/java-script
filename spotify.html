@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width, initial-scale=1.0">
+    <title>SPOTIFY</title>
+</head>
+
+<body>
+
+<h2>Mini Spotify</h2>
+
+<select id="director">
+<option value="">Select Music Director</option>
+<option value="arr">A.R Rahman</option>
+<option value="anirudh">Anirudh</option>
+<option value="yuvan">Yuvan</option>
+<option value="illayaraja">illayaraja</option>
+<option value="sid sriram">sid siram</option>
+</select>
+
+<button onclick="showsongs()">Show Songs</button>
+
+<p id="playlist"></p>
+
+<script>
+
+function showsongs(){
+
+let director = document.getElementById("director").value;
+let playlist = document.getElementById("playlist");
+
+if(director === "arr"){
+playlist.innerHTML = "Munbe Vaa <br> Ennavale <br> Vellai Pookal";
+}
+
+else if(director === "anirudh"){
+playlist.innerHTML = "Arabic Kuthu <br> Vaathi Coming <br> Donu Donu";
+}
+
+else if(director === "yuvan"){
+playlist.innerHTML = "Rowdy Baby <br> Kadhal Aasai <br> Oru Naalil";
+}
+
+else if(director === "illayaraja"){
+playlist.innerHTML = "Marguo Marguo <br> Rasathi unna <br> sorgame endralum <br>";
+}
+
+else{
+playlist.innerHTML = "Please select music director";
+}
+
+}
+
+</script>
+</body>
+</html>

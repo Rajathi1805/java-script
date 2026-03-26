@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<h2>Ascending Numbers</h2>
+
+<p id="demo"></p>
+
+<script>
+
+let numbers = [5, 2, 9, 1, 7];
+
+numbers.sort(function(a,b){
+return a - b;
+});
+
+document.getElementById("demo").innerHTML = numbers;
+
+</script>
+</html> 
+</body>

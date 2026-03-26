@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let arr = [10,25,5,40,15];
+        let Max = arr[0];
+        let Min = arr[0];
+        let secondMax = arr[0];
+        let secondMin = arr[0];
+for (let i = 1; i < arr.length; i++) {
+
+    if (arr[i] > Max) {
+        secondMax = Max ;
+        max = arr[i];    
+    } else if (arr[i] > secondMax && arr[i] !== Max) {
+        secondMax = arr[i]; 
+    }
+
+    
+    if (arr[i] < Min) {
+        secondMin = Min; 
+        Min = arr[i];    
+    } else if (arr[i] < secondMin && arr[i] !== Min) {
+        secondMin = arr[i]; 
+    }
+}
+
+console.log("Second Maximum:", secondMax);
+console.log("Second Minimum:", secondMin); 
+</script>
+</body>
+</html>

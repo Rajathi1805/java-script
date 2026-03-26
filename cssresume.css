@@ -1,0 +1,29 @@
+.name
+{display: block;
+    background-color: blanchedalmond;
+    box-sizing: border-box;}
+    .link{
+        background-color:palegreen;
+    }
+    .career{
+        text-align: center;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        font-size: x-large;
+    color: blue;
+    }
+    .education{
+        text-align: center;
+        color: purple;
+
+    }
+.list
+{
+    font-size: xx-large;
+    background-color: aqua;
+}
+.image
+{
+background-color: red;
+
+
+}

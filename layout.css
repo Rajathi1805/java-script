@@ -1,0 +1,82 @@
+header{
+    background-color: blue;
+    display: flex;
+    align-items: center;
+    padding: 20px 12%;
+    gap: 20px;
+    position: static;
+    top:0px;
+}
+.bng
+{
+    background-color: yellow;
+}
+.logo img{
+    object-fit: contain;
+    height: 60px;
+    width: auto;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 20px;    
+    padding: 5px;
+}
+.button{
+    background-color:white ;
+    color: blue;
+    padding: 6px 30px;
+    border:none;
+    font-weight: bold;
+    cursor:pointer;
+}
+.cart{
+    background-color:white ;
+    color: blue;
+    padding: 6px 30px;
+    border:none;
+    font-weight: bold;
+    cursor:pointer;
+    
+}
+header input{
+    flex: 1;
+    padding: 8px;
+    border: none;
+    border-radius: 2px;
+    outline: none;
+
+}
+.menu{
+    cursor: pointer;
+    font-size: 40px;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+}
+p{
+    word-spacing: 30px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 40px;
+}
+.offer
+{
+    margin: 50px;
+    align-items: center;
+}
+.img
+{
+ margin-left: 10px;
+ display: grid;
+ grid-template-columns: repeat(4,1fr);
+ gap: 70px;
+ padding: 20px;
+}
+.product1 img
+{
+    height: 200px;
+    width: 200px;
+    object-fit: contain;
+}
+
